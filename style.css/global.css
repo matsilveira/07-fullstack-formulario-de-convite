@@ -4,6 +4,55 @@
   box-sizing: border-box;
 }
 
-body {
-  background-color: black;
+:root {
+  /* brand colors */
+  --brand-light: #59b2ff;
+  --brand-mid: #3487cf;
+  --brand-dark: #1d6fb6;
+
+  /* accent colors */
+  --purple: #b259ff;
+  --fuschia: #ff59f9;
+  --pink: #ff598b;
+  --orange: #ff8b59;
+  --yellow: #ffcd59;
+  --lime: #e1ff59;
+  --green: #59ff91;
+  --cyan: #59fff9;
+  --navy: #6a59ff;
+
+  /* feedback */
+  --danger: #ff5959;
+
+  /* input */
+  --input-base: #1c1f21;
+  --input-stroke: #363b40;
+  --input-placeholder: #869198;
+
+  /* shape colors */
+  --shape-bg: #131516;
+  --shape-body: #212427;
+  --shape-button: #2d3136;
+  --shape-hover: #383d42;
+
+  /* text colors */
+  --text-body: #c8cdd0;
+  --text-heading: #f9f9f9;
+
+  /* typography */
+  --font-family: "Leckerli One", sans-serif;
+  --logo: 400 2.5rem/1 var(--font-family);
+
+  --font-family2: "Baloo 2", sans-serif;
+  --text-h2: 600 1.75rem / auto var(--font-family2);
+  --text-h3: 600 1.125rem / auto var(--font-family2);
+
+  --font-family3: "Open Sans", sans-serif;
+  --text-bodymd: 400 1rem / auto var(--font-family3);
+  --text-bodysm: 400 0.875rem / auto var(--font-family3);
+  --text-bodyxs: 400 0.75rem / auto var(--font-family3);
+}
+
+h1 {
+  font: var(--logo);
 }
