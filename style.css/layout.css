@@ -1,0 +1,28 @@
+#app {
+  display: grid;
+  grid-template-columns: 35% 65%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+aside {
+  background-image: url(../assets/Background.png);
+  background-size: cover;
+  max-height: 100%;
+  padding: 2rem;
+
+  & img {
+    width: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  & h1 {
+    color: var(--pink);
+  }
+
+  & p {
+    font: 300 1rem/1 var(--font-family3);
+    color: var(--text-heading);
+    margin-top: 0.25rem;
+  }
+}

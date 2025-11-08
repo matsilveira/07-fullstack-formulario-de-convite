@@ -41,16 +41,16 @@
 
   /* typography */
   --font-family: "Leckerli One", sans-serif;
-  --logo: 400 2.5rem/1 var(--font-family);
+  --logo: 400 2.5rem/1.5 var(--font-family);
 
   --font-family2: "Baloo 2", sans-serif;
-  --text-h2: 600 1.75rem / auto var(--font-family2);
-  --text-h3: 600 1.125rem / auto var(--font-family2);
+  --text-h2: 600 1.75rem/1 var(--font-family2);
+  --text-h3: 600 1.125rem/1 var(--font-family2);
 
   --font-family3: "Open Sans", sans-serif;
-  --text-bodymd: 400 1rem / auto var(--font-family3);
-  --text-bodysm: 400 0.875rem / auto var(--font-family3);
-  --text-bodyxs: 400 0.75rem / auto var(--font-family3);
+  --text-bodymd: 400 1rem/1 var(--font-family3);
+  --text-bodysm: 400 0.875rem/1 var(--font-family3);
+  --text-bodyxs: 400 0.75rem/1 var(--font-family3);
 }
 
 h1 {
