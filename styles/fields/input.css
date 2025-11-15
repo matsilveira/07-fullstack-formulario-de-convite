@@ -1,0 +1,21 @@
+input,
+textarea,
+select {
+  background-color: var(--input-base);
+  color: var(--input-placeholder);
+  font: var(--text-bodymd);
+
+  padding: 1rem;
+  border: 1px solid var(--input-stroke);
+  border-radius: 0.5rem;
+
+  margin-top: 0.75rem;
+}
+
+label {
+  font: var(--text-bodysm);
+  color: var(--text-heading);
+  /* margin-bottom: 0.75rem; */
+}
+
+
