@@ -8,6 +8,7 @@ fieldset {
   border: none;
   display: grid;
   gap: 1rem;
+  margin-bottom: 3rem;
 }
 
 legend {
@@ -48,6 +49,7 @@ legend + div {
   background-color: var(--input-base);
   border: 1px solid var(--input-stroke);
   border-radius: 0.5rem;
+  cursor: pointer;
   
   & .segmented-control {
     display: flex;
@@ -56,7 +58,7 @@ legend + div {
     text-align: center;
     align-items: center;
     justify-content: center;
-    cursor: pointer;
+    /* cursor: pointer; */
     
     & .radio-img-presencial {
       background-image: url(../assets/icons/building.svg);
@@ -117,3 +119,16 @@ legend + div {
     }
   }
 }
+
+
+
+.event-wrapper {
+  display: grid;
+}
+
+.theme-selection {
+  display: grid;
+  background-color: var(--shape-button);
+
+}
+
