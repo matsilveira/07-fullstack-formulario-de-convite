@@ -53,7 +53,7 @@
             <h2>Sobre o evento</h2>
           </legend>
 
-          <!-- Primeira seção do formulário-->
+          <!-- Primeira seção: Sobre -->
           <div class="input-wrapper">
             <label for="event-name">Título</label>
             <input
@@ -127,6 +127,8 @@
           </div>
         </fieldset>
 
+        <!-- Segunda seção: Personalização -->
+         <!-- Título do formulário -->
         <fieldset>
           <legend>
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -135,6 +137,7 @@
             <h2>Personalização</h2>
           </legend>
 
+          <!-- colors -->
           <div class="radio-wrapper">
             <label>Cor Principal</label>
               <div class="radio-colors">
@@ -176,17 +179,120 @@
               </div>
           </div>
 
-          <!-- <div class="event-wrapper">
+          <!-- tema do evento -->
+          <div>
             <label for="">Tema do Evento</label>
-            <div class="theme-selection">
-              <img src="assets/images/Image-1.png" alt="">
-              <label for="">Aniversário</label>
+            <div class="event-wrapper">
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="birthday" value="birthday" checked>
+                <img src="assets/images/Image.png" alt="">
+                <label for="birthday">Aniversário</label>
+              </div>
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="children" value="children">
+                <img src="assets/images/Image-1.png" alt="">
+                <label for="children">Infantil</label>
+              </div>
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="highschool" value="highschool">
+                <img src="assets/images/Image-2.png" alt="">
+                <label for="highschool">Formatura</label>
+              </div>
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="marriage" value="marriage">
+                <img src="assets/images/Image-3.png" alt="">
+                <label for="marriage">Casamento</label>
+              </div>
+
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="babyparty" value="babyparty">
+                <img src="assets/images/Image-4.png" alt="">
+                <label for="babyparty">Chá de bebê</label>
+              </div>
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="panparty" value="panparty">
+                <img src="assets/images/Image-5.png" alt="">
+                <label for="panparty">Chá de panela</label>
+              </div>
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="carnival" value="carnival">
+                <img src="assets/images/Image-6.png" alt="">
+                <label for="carnival">Carnaval</label>
+              </div>
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="easter" value="easter">
+                <img src="assets/images/Image-7.png" alt="">
+                <label for="easter">Páscoa</label>
+              </div>
+
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="stjohn" value="stjohn">
+                <img src="assets/images/Image-8.png" alt="">
+                <label for="stjohn">São João</label>
+              </div>
+              <div class="theme-inner">
+                <input type="radio" name="theme" id="halloween" value="halloween">
+                <img src="assets/images/Image-9.png" alt="">
+                <label for="halloween">Halloween</label>
+              </div>
+              <div class="theme-inner">
+                <img src="assets/images/Image-10.png" alt="">
+                <label for="">Natal</label>
+              </div>
+              <div class="theme-inner">
+                <img src="assets/images/Image-11.png" alt="">
+                <label for="">Outro</label>
+              </div>
+
             </div>
-            <div class="theme-selection">
-              <img src="assets/images/Image-1.png" alt="">
-              <label for="">Aniversário</label>
+          </div>
+
+          <!-- estilo e upload -->
+           <div class="grid-16">
+            <div class="toggle-container">
+
+              <div class="switch-group">
+                
+                <label>Estilo</label>
+                <div class="dark-button">
+                  
+                  <div class="switch-toggle">
+                    <input type="checkbox" id="cnk">
+                    <label for="cnk" class="switch">
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+
+                  <label class="mode-label" for="cnk">
+                    <span class="dark-text">Escuro</span>
+                    <span class="light-text">Claro</span>
+                  </label>
+
+                </div>
+              </div>
             </div>
-          </div> -->
+
+            <!-- upload -->
+            <div>
+              <label for="cover-file">Foto de Capa</label>
+              <div class="droparea">
+                <div class="dropzone">
+                  <div class="upload-icon"></div>
+                  <p>Selecionar</p>
+                </div>
+                <input type="file" id="cover-file" name="cover-file">
+              </div>
+            </div>
+            
+           </div>
+
+           <legend>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M8 1.25C8.41421 1.25 8.75 1.58579 8.75 2V3.25H15.25V2C15.25 1.58579 15.5858 1.25 16 1.25C16.4142 1.25 16.75 1.58579 16.75 2V3.25H19C20.5188 3.25 21.75 4.48122 21.75 6V20C21.75 21.5188 20.5188 22.75 19 22.75H5C3.48122 22.75 2.25 21.5188 2.25 20V6C2.25 4.48122 3.48122 3.25 5 3.25H7.25V2C7.25 1.58579 7.58579 1.25 8 1.25ZM5 4.75C4.30964 4.75 3.75 5.30964 3.75 6V20C3.75 20.6904 4.30964 21.25 5 21.25H19C19.6904 21.25 20.25 20.6904 20.25 20V6C20.25 5.30964 19.6904 4.75 19 4.75H5ZM12 8.75C11.3096 8.75 10.75 9.30964 10.75 10C10.75 10.6904 11.3096 11.25 12 11.25C12.6904 11.25 13.25 10.6904 13.25 10C13.25 9.30964 12.6904 8.75 12 8.75ZM9.25 10C9.25 8.48122 10.4812 7.25 12 7.25C13.5188 7.25 14.75 8.48122 14.75 10C14.75 11.5188 13.5188 12.75 12 12.75C10.4812 12.75 9.25 11.5188 9.25 10ZM7.05546 16.0555C7.57118 15.5397 8.27065 15.25 9 15.25H15C15.7293 15.25 16.4288 15.5397 16.9445 16.0555C17.4603 16.5712 17.75 17.2707 17.75 18C17.75 18.4142 17.4142 18.75 17 18.75C16.5858 18.75 16.25 18.4142 16.25 18C16.25 17.6685 16.1183 17.3505 15.8839 17.1161C15.6495 16.8817 15.3315 16.75 15 16.75H9C8.66848 16.75 8.35054 16.8817 8.11612 17.1161C7.8817 17.3505 7.75 17.6685 7.75 18C7.75 18.4142 7.41421 18.75 7 18.75C6.58579 18.75 6.25 18.4142 6.25 18C6.25 17.2707 6.53973 16.5712 7.05546 16.0555Z" fill="#869198"/>
+            </svg>
+            <h2>Dados para contato</h2>
+           </legend>
+
         </fieldset>
       </form>
     </main>

@@ -8,14 +8,12 @@ select {
   padding: 1rem;
   border: 1px solid var(--input-stroke);
   border-radius: 0.5rem;
-
-  margin-top: 0.75rem;
 }
 
 label {
   font: var(--text-bodysm);
   color: var(--text-heading);
-  /* margin-bottom: 0.75rem; */
+  margin-bottom: 0.75rem;
 }
 
 input[type="radio"] {

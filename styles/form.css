@@ -84,6 +84,7 @@ legend + div {
       font: 300 0.875rem/1 var(--font-family3);
       color: var(--text-heading);
       margin-left: 0.25rem;
+      margin-bottom: 0;
     }
 
     &:hover {
@@ -120,15 +121,47 @@ legend + div {
   }
 }
 
-
-
 .event-wrapper {
   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.375rem, 1fr));
+  gap: .5rem;
+  margin-bottom: 1.75rem ;
 }
 
-.theme-selection {
+.theme-inner {
   display: grid;
   background-color: var(--shape-button);
+  align-items: center;
+  
+  border-radius: .5rem;
+  padding: 0.25rem;
+  margin-top: 1rem;
 
+  & input {
+    all: unset;
+  }
+
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  & label {
+    margin-block: .5rem;
+    text-align: center;
+  }
+
+  &:hover {
+    border: 2px solid var(--brand-light);
+  }
+
+  &:has(:checked) {
+    border: 2px solid var(--brand-light);
+  }
+}
+
+.cover-container {
+  display: grid;
 }
 
