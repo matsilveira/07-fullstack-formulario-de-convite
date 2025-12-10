@@ -19,3 +19,8 @@ label {
 input[type="radio"] {
   appearance: none;
 }
+
+/* input[type="checkbox"] {
+  appearance: none;
+} */
+

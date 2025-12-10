@@ -165,3 +165,7 @@ legend + div {
   display: grid;
 }
 
+.divider {
+  border-bottom: 1px solid var(--input-stroke);
+  margin: 3rem 0 3rem;
+}
