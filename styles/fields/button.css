@@ -1,0 +1,36 @@
+.button-container {
+  display: flex;
+  margin-top: 3rem;
+  justify-content: end;
+}
+
+.btn-invite {
+  background-color: var(--brand-dark);
+  border-radius: .5rem;
+  border: none;
+  padding: .5rem 1.25rem;
+  display: flex;
+  gap: .75rem;
+  height: 3rem;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.btn-icon {
+
+  
+  & img {
+    width: 1.25rem;
+    height: 1.25rem;
+    align-items: center;
+    display: flex;
+  }
+
+}
+
+.btn-text {
+  text-align: center;
+  font: 500 1rem/1 var(--font-family3);
+  color: white;
+}
