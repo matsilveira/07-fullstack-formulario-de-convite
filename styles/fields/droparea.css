@@ -13,7 +13,7 @@ input::file-selector-button {
 
 .droparea {
   display: flex;
-  align-items: center;
+  /* align-items: center; */
 }
 
 .dropzone {

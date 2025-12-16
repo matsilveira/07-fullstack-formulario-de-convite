@@ -4,7 +4,7 @@
   cursor: pointer;
 
   & a {
-  font: 500 1rem/1 var(--font-family3);
+  font: 400 1rem/1 var(--font-family3);
   color: var(--brand-light);
   }
 

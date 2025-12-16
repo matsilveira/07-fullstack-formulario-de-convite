@@ -6,8 +6,19 @@ select {
   font: var(--text-bodymd);
 
   padding: 1rem;
+  /* outline: 1px solid var(--input-stroke); */
   border: 1px solid var(--input-stroke);
   border-radius: 0.5rem;
+
+  &:hover {
+    border: 1px solid var(--brand-light);
+  }
+
+  &:checked {
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid var(--brand-light);
+  }
 }
 
 label {

@@ -34,6 +34,7 @@ legend + div {
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
   width: 100%;
+  justify-content: space-between;
 }
 
 .grid-col2 {
@@ -90,6 +91,7 @@ legend + div {
     &:hover {
       background-color: var(--shape-button);
       font: 500 0.875rem/1 var(--font-family3);
+      border: 1px solid var(--brand-light);
     }
 
     &:focus {
@@ -153,11 +155,11 @@ legend + div {
   }
 
   &:hover {
-    border: 2px solid var(--brand-light);
+    outline: 2px solid var(--brand-light);
   }
 
   &:has(:checked) {
-    border: 2px solid var(--brand-light);
+    outline: 2px solid var(--brand-light);
   }
 }
 
