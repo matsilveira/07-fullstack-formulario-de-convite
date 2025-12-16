@@ -21,6 +21,28 @@ select {
   }
 }
 
+input {
+  &:invalid {
+    border: 1px solid var(--danger);
+  }
+
+  &[required] + .error {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+
+    font: var(--text-bodysm);
+    color: var(--danger);
+    font-size: 0.75rem;
+
+    margin-top: .5rem;
+  }
+
+  &:not(:focus):valid + .error {
+    display: none;
+  }
+}
+
 label {
   font: var(--text-bodysm);
   color: var(--text-heading);

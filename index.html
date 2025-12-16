@@ -297,7 +297,11 @@
             <!-- input nome -->
             <div class="input-wrapper">
               <label for="contact-name">Nome</label>
-              <input type="text" id="contact-name" name="contact-name" placeholder="Nome Completo">
+              <input type="text" id="contact-name" name="contact-name" placeholder="Nome Completo" required>
+              <div class="error">
+                <img src="assets/icons/circle-alert.svg" alt="Ícone de alerta vermelho">
+                <span>Campo obrigatório</span>
+              </div>
             </div>
 
             <!-- input email e telefone-->
@@ -316,6 +320,7 @@
 
             <div class="divider"></div>
 
+            <!-- termos -->
             <div class="terms-wrapper">
               <div class="checkbox-wrapper">
                 <div class="checkbox-image"></div>
@@ -343,6 +348,7 @@
               </label>
             </div>
 
+            <!-- botão submit -->
             <div class="button-container">
               <button type="submit" class="btn-invite">
                 <span class="btn-icon">
