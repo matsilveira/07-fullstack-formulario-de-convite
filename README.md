@@ -1,18 +1,18 @@
 # Festivite 🎉
 
-Um formulário para criar convites digitais: dados do evento, cor, tema, foto de capa e contato.
+A form to create digital invitations: event details, color, theme, cover photo and contact.
 
-Projeto 07 do curso Full Stack da Rocketseat, feito com HTML e CSS.
+Project 07 of Rocketseat's Full Stack course, built with HTML and CSS.
 
 <img src=".github/preview.png" alt="Festivite 🎉" width="800">
 
-## O que pratiquei
+## What I practiced
 
-- Seleção de cor e tema só com HTML e CSS
-- Switch, radios e checkboxes personalizados
-- Estados de erro nos campos
-- Grid, Flexbox e variáveis CSS
+- Color and theme selection with just HTML and CSS
+- Custom switch, radio buttons and checkboxes
+- Field error states
+- Grid, Flexbox and CSS variables
 
-## Como ver
+## How to view
 
-Baixe o repositório e rode com um servidor local (por exemplo, a extensão Live Server do VS Code). Abrindo o `index.html` direto, o estilo não carrega.
+Download the repository and run it with a local server (for example, the Live Server extension for VS Code). Opening `index.html` directly won't load the styles.
